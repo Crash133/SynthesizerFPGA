@@ -1,0 +1,5 @@
+PLL_Name	datapath:data|audio_pll:pll|altpll:altpll_component|altpll_4q21:auto_generated|pll1
+PLLJITTER	41
+PLLSPEmax	84
+PLLSPEmin	-53
+

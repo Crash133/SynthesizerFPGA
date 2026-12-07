@@ -1,0 +1,17 @@
+# Quartus II build products and caches
+db/
+incremental_db/
+output_files/
+simulation/
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.jdi
+*.sld
+*.qws
+
+# Editor backups
+*.bak
+*.vhd.bak

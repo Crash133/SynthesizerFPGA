@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="Synth">
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:0:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:4:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:1:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:3:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:5:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:7:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|audio_pll:pll|altpll:altpll_component" CBX_FILE_NAME="altpll_4q21.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:2:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|Synth|datapath:data|tone_gen:\gen_voices:6:voice|lpm_mult:Mult0" CBX_FILE_NAME="mult_16t.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

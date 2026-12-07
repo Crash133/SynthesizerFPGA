@@ -1,0 +1,81 @@
+
+State Machine - |Synth|datapath:data|lcd_driver:lcddriver|state
+Name state.ST_WAIT state.ST_HOLD state.ST_ENABLE state.ST_SETUP state.ST_LOAD state.ST_POWERUP 
+state.ST_POWERUP 0 0 0 0 0 0 
+state.ST_LOAD 0 0 0 0 1 1 
+state.ST_SETUP 0 0 0 1 0 1 
+state.ST_ENABLE 0 0 1 0 0 1 
+state.ST_HOLD 0 1 0 0 0 1 
+state.ST_WAIT 1 0 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:7:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:6:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:5:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:4:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:3:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:2:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:1:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|tone_gen:\gen_voices:0:voice|adsr:env|state
+Name state.S_RELEASE state.S_SUSTAIN state.S_DECAY state.S_ATTACK state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 
+state.S_ATTACK 0 0 0 1 1 
+state.S_DECAY 0 0 1 0 1 
+state.S_SUSTAIN 0 1 0 0 1 
+state.S_RELEASE 1 0 0 0 1 
+
+State Machine - |Synth|datapath:data|i2c_config:cfg|state
+Name state.S_DONE state.S_STOP state.S_BIT state.S_START state.S_WAIT 
+state.S_WAIT 0 0 0 0 0 
+state.S_START 0 0 0 1 1 
+state.S_BIT 0 0 1 0 1 
+state.S_STOP 0 1 0 0 1 
+state.S_DONE 1 0 0 0 1 
